@@ -1,0 +1,19 @@
+DAILY TOOLS 7.0 — Google-inspired app grid
+
+- Rebuilt the homepage visual language around a Google Apps Launcher-style tool grid.
+- Replaced the oversized decorative hero with a focused search-first introduction.
+- Reworked category tiles, tool cards, filters, header, quick links and footer.
+- Added responsive grid breakpoints for desktop, tablet and mobile.
+- Retained existing PHP routing, tool metadata, search/filter/favorites interactions and service folders.
+- Removed the stacked v5/v6 homepage override styles from index.php to reduce conflicting CSS.
+- No external fonts, CDNs or new network dependencies.
+
+Note: the three SQLite-backed dedicated services require PHP SQLite3/PDO SQLite support on the hosting account.
+
+DAILY TOOLS 8.0 — unified tool workspaces
+
+- Rebuilt the visual system across all 28 standalone tool pages so each page shares the homepage's Google-inspired neutral surfaces, blue accents, app bar, typography, buttons, cards, and responsive behavior.
+- Reworked tool headers, workspaces, input controls, result panels, side information panels, related-tool cards, and footers into one consistent design language.
+- Added responsive layouts for desktop, tablet, and mobile, plus dark-mode styling that follows the existing theme toggle.
+- Preserved the original tool markup, IDs, PHP routes, and JavaScript behavior; this release is a presentation-layer redesign.
+- No external fonts, CDNs, or new network dependencies.

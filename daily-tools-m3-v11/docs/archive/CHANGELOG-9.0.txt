@@ -1,0 +1,7 @@
+DAILY TOOLS 9.0
+- Rebuilt homepage information architecture inspired by WTools: clear search-first hero, compact category directory, popular tool discovery and consistent tool cards.
+- Unified the UI of all 28 standalone tools.
+- Applied the same visual language to DAILYchat, DAILYpaste, DAILYfile, DAILY Time and DAILY State.
+- Improved responsive layouts, focus states, dark theme and related-tool navigation.
+- Preserved tool markup, identifiers and application logic wherever possible.
+- No new external CDN, font or runtime dependency.

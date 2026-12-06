@@ -1,0 +1,8 @@
+DAILY TOOLS 6.0 — Material 3 Expressive inspired visual redesign
+
+- Rebuilt homepage visual language with stronger typography, expressive color, asymmetrical hero composition, adaptive category cards and redesigned tool cards.
+- Refined responsive behavior, dark theme, reduced-motion accessibility and subtle reveal/hover transitions.
+- Preserved existing PHP routing, tool HTML/JS, favorites, search, filters, and first-party service folders.
+- No external fonts, CDNs, or runtime dependencies added.
+
+Design is inspired by Material 3 Expressive principles; it is not an official Google implementation.
